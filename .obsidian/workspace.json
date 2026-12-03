@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "source/_posts/计网第六章.md",
+                "file": "source/_posts/考研英语.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "计网第六章"
+              "title": "考研英语"
             }
           },
           {
@@ -111,7 +111,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 279.5
+    "width": 279.5,
+    "collapsed": true
   },
   "right": {
     "id": "4b6803a237e23d71",
@@ -229,17 +230,18 @@
   },
   "active": "9f816ff40ffee95c",
   "lastOpenFiles": [
-    "source/_posts/计网第六章.md",
+    "source/_posts/考研英语.md",
+    "source/_posts/考研单词.md",
+    "source/_posts/概率论第二章.md",
     "source/_posts/考研纪要.md",
+    "source/_posts/计网第六章.md",
     "source/_posts/计网第五章.md",
     "source/_posts/高数第十一章.md",
     "source/_posts/高数第十二章.md",
     "source/_posts/计网第四章.md",
     "source/_posts/线代第三章.md",
     "source/_posts/计网第三章.md",
-    "source/_posts/概率论第二章.md",
     "source/_posts/高数第二章.md",
-    "source/_posts/考研单词.md",
     "source/_posts/计网第二章.md",
     "source/_posts/计网第一章.md",
     "source/_posts/线代第二章.md",
@@ -248,7 +250,6 @@
     "source/_posts/二叉树及其实现.md",
     "source/_posts/堆及堆排序.md",
     "source/_posts/数据结构第六章.md",
-    "source/_posts/考研英语.md",
     "source/_posts/高数第一章.md",
     "source/_posts/马原第二章.md",
     "source/_posts/马原第三章.md",
