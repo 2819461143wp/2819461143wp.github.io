@@ -4,5 +4,7 @@
   "accentColor": "#2b43f7",
   "theme": "moonstone",
   "baseFontSize": 22,
-  "showRibbon": true
+  "showRibbon": false,
+  "showViewHeader": false,
+  "nativeMenus": false
 }

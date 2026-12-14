@@ -1,4 +1,5 @@
 {
-  "strictLineBreaks": false,
-  "showLineNumber": true
+  "strictLineBreaks": true,
+  "showLineNumber": true,
+  "vimMode": false
 }
